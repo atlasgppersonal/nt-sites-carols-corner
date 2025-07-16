@@ -4,9 +4,9 @@ import { CheckCircle, PartyPopper, Globe, MessageSquare } from "lucide-react";
 import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
 
 const highlights = [
-    { icon: <MessageSquare className="h-8 w-8 text-primary"/>, title: 'Intensive Spanish', description: 'Daily project-based language lessons.' },
-    { icon: <Globe className="h-8 w-8 text-primary"/>, title: 'Cultural Trips', description: 'Explore Medellín and its surroundings.' },
-    { icon: <PartyPopper className="h-8 w-8 text-primary"/>, title: 'Fun Activities', description: 'Salsa dancing, cooking classes, and more.' },
+    { icon: <MessageSquare className="h-8 w-8 text-primary"/>, title: 'Intensive Language Learning', description: 'Daily project-based lessons.' },
+    { icon: <Globe className="h-8 w-8 text-primary"/>, title: 'Cultural Trips', description: 'Explore the local area and its surroundings.' },
+    { icon: <PartyPopper className="h-8 w-8 text-primary"/>, title: 'Fun Activities', description: 'Dancing, cooking classes, and more.' },
     { icon: <CheckCircle className="h-8 w-8 text-primary"/>, title: 'All-Inclusive', description: 'Accommodation, meals, and activities included.' },
 ];
 
@@ -17,7 +17,7 @@ export default function CampsPage() {
         <div className="container">
           <h1 className="font-headline text-5xl font-bold">Seasonal Camps</h1>
           <p className="mt-4 text-xl max-w-3xl mx-auto">
-            An unforgettable immersion experience. Combine intensive Spanish learning with cultural adventures in our Summer &amp; Winter camps.
+            An unforgettable immersion experience. Combine intensive language learning with cultural adventures in our Summer & Winter camps.
           </p>
         </div>
       </section>
@@ -37,7 +37,7 @@ export default function CampsPage() {
           <div>
             <h2 className="font-headline text-4xl font-bold">Live the Language</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Our seasonal camps are the ultimate way to accelerate your Spanish and fall in love with Colombian culture. Designed for teens and young adults, our program is a perfect balance of structured learning and spontaneous adventure.
+              Our seasonal camps are the ultimate way to accelerate your language skills and fall in love with a new culture. Designed for teens and young adults, our program is a perfect balance of structured learning and spontaneous adventure.
             </p>
             <Button size="lg" className="mt-8 bg-primary hover:bg-primary/90 text-primary-foreground">Register for Next Camp</Button>
           </div>
@@ -78,7 +78,7 @@ export default function CampsPage() {
                 </AccordionContent>
               </AccordionItem>
               <AccordionItem value="item-3">
-                <AccordionTrigger className="font-headline text-lg">What is the required Spanish level?</AccordionTrigger>
+                <AccordionTrigger className="font-headline text-lg">What is the required language level?</AccordionTrigger>
                 <AccordionContent>
                   All levels are welcome! We conduct a placement test upon arrival to place you in the correct class, from absolute beginner to advanced.
                 </AccordionContent>
@@ -86,7 +86,7 @@ export default function CampsPage() {
                <AccordionItem value="item-4">
                 <AccordionTrigger className="font-headline text-lg">What's included in the price?</AccordionTrigger>
                 <AccordionContent>
-                  The camp fee is all-inclusive, covering your Spanish classes, learning materials, accommodation (homestay or shared apartment), most meals, all scheduled activities and excursions, and airport transfer.
+                  The camp fee is all-inclusive, covering your classes, learning materials, accommodation (homestay or shared apartment), most meals, all scheduled activities and excursions, and airport transfer.
                 </AccordionContent>
               </AccordionItem>
             </Accordion>

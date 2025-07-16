@@ -44,9 +44,9 @@ export default function LanguageClassesPage() {
     <div>
       <section className="bg-primary text-primary-foreground py-20 text-center">
         <div className="container">
-          <h1 className="font-headline text-5xl font-bold">Spanish Language Classes</h1>
+          <h1 className="font-headline text-5xl font-bold">Language Classes</h1>
           <p className="mt-4 text-xl max-w-3xl mx-auto">
-            Immerse yourself in the Spanish language with our expert-led classes designed for all levels.
+            Immerse yourself in language with our expert-led classes designed for all levels.
           </p>
         </div>
       </section>
@@ -56,7 +56,7 @@ export default function LanguageClassesPage() {
           <div>
             <h2 className="font-headline text-4xl font-bold">Why Learn With Us?</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Our classes go beyond grammar and vocabulary. We focus on real-world communication, helping you to confidently speak Spanish from day one. Our curriculum is built around practical situations you'll encounter while living and traveling in a Spanish-speaking country.
+              Our classes go beyond grammar and vocabulary. We focus on real-world communication, helping you to confidently speak from day one. Our curriculum is built around practical situations you'll encounter while living and traveling.
             </p>
             <ul className="mt-6 space-y-3">
               {features.map((feature) => (
@@ -79,7 +79,7 @@ export default function LanguageClassesPage() {
           <div>
             <Image
               src="https://placehold.co/600x450.png"
-              alt="Students in a Spanish class"
+              alt="Students in a language class"
               width={600}
               height={450}
               className="rounded-lg shadow-lg"

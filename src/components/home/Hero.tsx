@@ -30,10 +30,10 @@ export function Hero() {
       />
       <div className="relative z-20 text-center p-4">
         <h1 className="font-headline text-5xl md:text-7xl font-bold drop-shadow-lg">
-          Connect, Learn, and Grow in Medellín
+          Connect, Learn, and Grow
         </h1>
         <p className="mt-4 text-lg md:text-xl max-w-3xl mx-auto drop-shadow-md">
-          Immerse yourself in Spanish, share a dynamic co-working space, and experience the vibrant culture of Colombia with LinguaHub.
+          Immerse yourself in language, share a dynamic co-working space, and experience a vibrant culture with Caro's Conversation Corner.
         </p>
         <Dialog>
           <DialogTrigger asChild>

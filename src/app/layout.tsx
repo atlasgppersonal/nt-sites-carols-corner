@@ -7,8 +7,8 @@ import { Footer } from '@/components/common/Footer';
 import { FloatingBookingButton } from '@/components/common/FloatingBookingButton';
 
 export const metadata: Metadata = {
-  title: 'Medellín LinguaHub',
-  description: 'Language classes, co-working, and cultural immersion in Medellín.',
+  title: "Caro's Conversation Corner",
+  description: 'Language classes, co-working, and cultural immersion.',
 };
 
 export default function RootLayout({

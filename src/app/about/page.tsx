@@ -7,9 +7,9 @@ export default function AboutPage() {
     <div>
       <section className="bg-secondary py-20 text-center">
         <div className="container">
-          <h1 className="font-headline text-5xl font-bold">About LinguaHub</h1>
+          <h1 className="font-headline text-5xl font-bold">About Caro's Conversation Corner</h1>
           <p className="mt-4 text-xl text-secondary-foreground max-w-3xl mx-auto">
-            More than just a school, we are a vibrant community hub for learners, creators, and explorers in the heart of Medellín.
+            More than just a school, we are a vibrant community hub for learners, creators, and explorers.
           </p>
         </div>
       </section>
@@ -19,10 +19,10 @@ export default function AboutPage() {
           <div>
             <h2 className="font-headline text-4xl font-bold">Our Mission</h2>
             <p className="mt-4 text-lg text-muted-foreground">
-              Our mission is to provide an immersive and supportive environment where individuals can master the Spanish language, achieve their professional goals, and connect deeply with the local culture. We believe in learning through experience, connection, and community.
+              Our mission is to provide an immersive and supportive environment where individuals can master new languages, achieve their professional goals, and connect deeply with culture. We believe in learning through experience, connection, and community.
             </p>
             <p className="mt-4 text-lg text-muted-foreground">
-              From our dynamic language classes and productive co-working spaces to our engaging after-school programs and cultural camps, every aspect of LinguaHub is designed to foster growth, understanding, and friendship.
+              From our dynamic language classes and productive co-working spaces to our engaging after-school programs and cultural camps, every aspect of Caro's Conversation Corner is designed to foster growth, understanding, and friendship.
             </p>
           </div>
           <div>
@@ -43,13 +43,12 @@ export default function AboutPage() {
           <div className="text-center mb-12">
             <h2 className="font-headline text-4xl font-bold">Meet the Team</h2>
             <p className="text-lg text-muted-foreground mt-2">
-              The passionate individuals behind your Medellín experience.
+              The passionate individuals behind your learning experience.
             </p>
           </div>
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {/* Placeholder for team members */}
             {[
-              { name: 'Sofia Vega', role: 'Founder & Director', avatar: 'SV', image: 'https://placehold.co/100x100.png' },
+              { name: 'Caro Vega', role: 'Founder & Director', avatar: 'CV', image: 'https://placehold.co/100x100.png' },
               { name: 'Mateo Rojas', role: 'Lead Instructor', avatar: 'MR', image: 'https://placehold.co/100x100.png' },
               { name: 'Isabella Rios', role: 'Community Manager', avatar: 'IR', image: 'https://placehold.co/100x100.png' },
             ].map(member => (

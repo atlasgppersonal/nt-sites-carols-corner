@@ -7,7 +7,7 @@ const amenities = [
   "High-speed fiber optic internet",
   "Comfortable ergonomic chairs and desks",
   "Private meeting rooms and phone booths",
-  "Unlimited freshly brewed Colombian coffee",
+  "Unlimited freshly brewed coffee",
   "Vibrant community of professionals",
   "Networking events and workshops",
 ];
@@ -23,9 +23,9 @@ export default function CoWorkingPage() {
     <div>
       <section className="bg-secondary py-20 text-center">
         <div className="container">
-          <h1 className="font-headline text-5xl font-bold">Co-working in Medellín</h1>
+          <h1 className="font-headline text-5xl font-bold">Co-working Space</h1>
           <p className="mt-4 text-xl text-secondary-foreground max-w-3xl mx-auto">
-            Your productive and inspiring workspace in the heart of the city. Connect, create, and collaborate.
+            Your productive and inspiring workspace. Connect, create, and collaborate.
           </p>
         </div>
       </section>

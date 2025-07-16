@@ -16,7 +16,7 @@ export function Footer() {
           <div className="flex flex-col items-start">
             <Logo />
             <p className="mt-4 text-sm">
-              Your hub for language and culture in the heart of Medellín.
+              Your friendly corner for language and conversation.
             </p>
             <div className="flex space-x-4 mt-4">
               <Link href="#" className="hover:text-primary"><Instagram className="h-6 w-6" /></Link>
@@ -41,13 +41,13 @@ export function Footer() {
             <address className="mt-4 space-y-2 text-sm not-italic">
               <p>123 Calle, El Poblado</p>
               <p>Medellín, Colombia</p>
-              <p>Email: <a href="mailto:hola@linguahub.co" className="hover:text-primary">hola@linguahub.co</a></p>
+              <p>Email: <a href="mailto:hola@caroscorner.co" className="hover:text-primary">hola@caroscorner.co</a></p>
               <p>Phone: <a href="tel:+571234567890" className="hover:text-primary">+57 (123) 456-7890</a></p>
             </address>
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Medellín LinguaHub. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} Caro's Conversation Corner. All rights reserved.</p>
         </div>
       </div>
     </footer>

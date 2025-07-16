@@ -60,15 +60,15 @@ export default function ContactPage() {
                 <div className="mt-4 space-y-4 text-lg">
                     <div className="flex items-center gap-4">
                         <MapPin className="h-6 w-6 text-primary"/>
-                        <span>123 Calle, El Poblado, Medellín, Colombia</span>
+                        <span>123 Conversation St, English, USA</span>
                     </div>
                     <div className="flex items-center gap-4">
                         <Mail className="h-6 w-6 text-primary"/>
-                        <a href="mailto:hola@linguahub.co" className="hover:text-primary">hola@linguahub.co</a>
+                        <a href="mailto:hola@caroscorner.co" className="hover:text-primary">hola@caroscorner.co</a>
                     </div>
                     <div className="flex items-center gap-4">
                         <Phone className="h-6 w-6 text-primary"/>
-                        <a href="tel:+571234567890" className="hover:text-primary">+57 (123) 456-7890</a>
+                        <a href="tel:+11234567890" className="hover:text-primary">+1 (123) 456-7890</a>
                     </div>
                 </div>
             </div>
@@ -77,7 +77,7 @@ export default function ContactPage() {
               <div className="aspect-video w-full">
                 <Image 
                     src="https://placehold.co/600x400.png"
-                    alt="Map showing LinguaHub location"
+                    alt="Map showing location"
                     width={600}
                     height={400}
                     className="rounded-lg shadow-lg w-full h-full object-cover"
