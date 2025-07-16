@@ -22,11 +22,11 @@ export function Hero() {
       <div className="absolute inset-0 bg-black/50 z-10" />
       <Image
         src="https://placehold.co/1920x1080.png"
-        alt="Students in a classroom"
+        alt="A bustling and vibrant European street market with colorful buildings."
         layout="fill"
         objectFit="cover"
         className="z-0"
-        data-ai-hint="classroom study"
+        data-ai-hint="street market"
       />
       <div className="relative z-20 text-center p-4">
         <h1 className="font-headline text-5xl md:text-7xl font-bold drop-shadow-lg">
