@@ -1,0 +1,55 @@
+import Link from "next/link";
+import { Logo } from "./Logo";
+import { Facebook, Instagram, Twitter } from "lucide-react";
+
+const navLinks = [
+  { href: "/about", label: "About Us" },
+  { href: "/contact", label: "Contact" },
+  { href: "/admin", label: "Admin" },
+];
+
+export function Footer() {
+  return (
+    <footer className="bg-secondary text-secondary-foreground">
+      <div className="container py-12">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+          <div className="flex flex-col items-start">
+            <Logo />
+            <p className="mt-4 text-sm">
+              Your hub for language and culture in the heart of Medellín.
+            </p>
+            <div className="flex space-x-4 mt-4">
+              <Link href="#" className="hover:text-primary"><Instagram className="h-6 w-6" /></Link>
+              <Link href="#" className="hover:text-primary"><Facebook className="h-6 w-6" /></Link>
+              <Link href="#" className="hover:text-primary"><Twitter className="h-6 w-6" /></Link>
+            </div>
+          </div>
+          <div>
+            <h3 className="font-headline text-lg font-semibold">Quick Links</h3>
+            <ul className="mt-4 space-y-2">
+              {navLinks.map((link) => (
+                <li key={link.href}>
+                  <Link href={link.href} className="text-sm hover:text-primary">
+                    {link.label}
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+          <div>
+            <h3 className="font-headline text-lg font-semibold">Contact Us</h3>
+            <address className="mt-4 space-y-2 text-sm not-italic">
+              <p>123 Calle, El Poblado</p>
+              <p>Medellín, Colombia</p>
+              <p>Email: <a href="mailto:hola@linguahub.co" className="hover:text-primary">hola@linguahub.co</a></p>
+              <p>Phone: <a href="tel:+571234567890" className="hover:text-primary">+57 (123) 456-7890</a></p>
+            </address>
+          </div>
+        </div>
+        <div className="mt-8 border-t border-border pt-6 text-center text-sm">
+          <p>&copy; {new Date().getFullYear()} Medellín LinguaHub. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+  );
+}
