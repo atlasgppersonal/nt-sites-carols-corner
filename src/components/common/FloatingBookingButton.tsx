@@ -8,7 +8,7 @@ function BookingWidget() {
   return (
     <div className="w-full h-[600px]">
        <iframe
-          src="https://calendly.com/your-username/30min"
+          src="https://calendly.com/caroscornermedellin"
           width="100%"
           height="100%"
           frameBorder="0"

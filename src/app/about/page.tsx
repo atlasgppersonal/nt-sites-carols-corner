@@ -1,71 +1,74 @@
 import Image from "next/image";
-import { Card, CardContent } from "@/components/ui/card";
-import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 
 export default function AboutPage() {
   return (
     <div>
-      <section className="bg-secondary py-20 text-center">
-        <div className="container">
-          <h1 className="font-headline text-5xl font-bold">About Caro's Conversation Corner</h1>
-          <p className="mt-4 text-xl text-secondary-foreground max-w-3xl mx-auto">
-            More than just a school, we are a vibrant community hub for learners, creators, and explorers.
-          </p>
-        </div>
-      </section>
-
-      <section className="py-20">
-        <div className="container grid md:grid-cols-2 gap-12 items-center">
-          <div>
-            <h2 className="font-headline text-4xl font-bold">Our Mission</h2>
-            <p className="mt-4 text-lg text-muted-foreground">
-              Our mission is to provide an immersive and supportive environment where individuals can master new languages, achieve their professional goals, and connect deeply with culture. We believe in learning through experience, connection, and community.
-            </p>
-            <p className="mt-4 text-lg text-muted-foreground">
-              From our dynamic language classes and productive co-working spaces to our engaging after-school programs and cultural camps, every aspect of Caro's Conversation Corner is designed to foster growth, understanding, and friendship.
+      <div
+        className="relative py-20 bg-cover bg-center text-white"
+        style={{ backgroundImage: `url('/images/about_header_bg.png')` }}
+      >
+        <div className="absolute inset-0 bg-black opacity-40"></div>
+        <h1 className="relative z-10 text-4xl font-bold text-center">About Us</h1>
+      </div>
+      <div className="container mx-auto py-20 px-4 sm:px-6 lg:px-8">
+        <div className="flex flex-col md:flex-row items-center md:space-x-8">
+          <div className="md:w-1/2">
+            <h2 className="text-3xl font-bold mb-4">Our Mission</h2>
+            <p>
+              Our mission is to provide an immersive and supportive environment where language learners and digital nomads can connect, grow, and thrive. We believe in the power of conversation to foster understanding and build community.
             </p>
           </div>
-          <div>
+          <div className="md:w-1/2 mt-8 md:mt-0">
             <Image
-              src="https://placehold.co/600x400.png"
-              alt="A group of people collaborating"
+              src="/images/about_mission_image.png"
+              alt="Image representing mission and values"
               width={600}
               height={400}
-              className="rounded-lg shadow-lg"
-              data-ai-hint="team collaboration"
+              className="rounded-lg shadow-md"
             />
           </div>
         </div>
-      </section>
-
-      <section className="py-20 bg-secondary">
-        <div className="container">
-          <div className="text-center mb-12">
-            <h2 className="font-headline text-4xl font-bold">Meet the Team</h2>
-            <p className="text-lg text-muted-foreground mt-2">
-              The passionate individuals behind your learning experience.
-            </p>
+        <section className="py-16 bg-gray-50 mt-20">
+          <div className="container mx-auto px-4 text-center">
+            <h2 className="text-4xl font-bold mb-12">Meet Our Team</h2>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-12">
+              <div className="flex flex-col items-center">
+                <Image
+                  src="/images/caro_professional_v2.png"
+                  alt="Carolina Madrid"
+                  width={200}
+                  height={200}
+                  className="rounded-full object-cover mb-4 shadow-lg"
+                />
+                <h3 className="text-xl font-semibold">Carolina Madrid</h3>
+                <p className="text-gray-600">Owner</p>
+              </div>
+              <div className="flex flex-col items-center">
+                <Image
+                  src="/images/jose_escobar_professional_v2.png"
+                  alt="Jose Escobar"
+                  width={200}
+                  height={200}
+                  className="rounded-full object-cover mb-4 shadow-lg"
+                />
+                <h3 className="text-xl font-semibold">Jose Escobar</h3>
+                <p className="text-gray-600">COO</p>
+              </div>
+              <div className="flex flex-col items-center">
+                <Image
+                  src="/images/gio_pugliese_professional.png"
+                  alt="Gio Pugliese"
+                  width={200}
+                  height={200}
+                  className="rounded-full object-cover mb-4 shadow-lg"
+                />
+                <h3 className="text-xl font-semibold">Gio Pugliese</h3>
+                <p className="text-gray-600">Marketing Manager</p>
+              </div>
+            </div>
           </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
-            {[
-              { name: 'Caro Vega', role: 'Founder & Director', avatar: 'CV', image: 'https://placehold.co/100x100.png' },
-              { name: 'Mateo Rojas', role: 'Lead Instructor', avatar: 'MR', image: 'https://placehold.co/100x100.png' },
-              { name: 'Isabella Rios', role: 'Community Manager', avatar: 'IR', image: 'https://placehold.co/100x100.png' },
-            ].map(member => (
-               <Card key={member.name} className="text-center">
-                 <CardContent className="p-6">
-                   <Avatar className="mx-auto mb-4 h-24 w-24">
-                     <AvatarImage src={member.image} alt={member.name} data-ai-hint="person smiling"/>
-                     <AvatarFallback>{member.avatar}</AvatarFallback>
-                   </Avatar>
-                   <h3 className="font-headline text-xl font-bold">{member.name}</h3>
-                   <p className="text-primary">{member.role}</p>
-                 </CardContent>
-               </Card>
-            ))}
-          </div>
-        </div>
-      </section>
+        </section>
+      </div>
     </div>
   );
 }

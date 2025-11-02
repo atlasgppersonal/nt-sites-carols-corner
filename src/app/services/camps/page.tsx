@@ -1,97 +1,37 @@
 import Image from "next/image";
-import { Button } from "@/components/ui/button";
-import { CheckCircle, PartyPopper, Globe, MessageSquare } from "lucide-react";
-import { Accordion, AccordionContent, AccordionItem, AccordionTrigger } from "@/components/ui/accordion";
-
-const highlights = [
-    { icon: <MessageSquare className="h-8 w-8 text-primary"/>, title: 'Intensive Language Learning', description: 'Daily project-based lessons.' },
-    { icon: <Globe className="h-8 w-8 text-primary"/>, title: 'Cultural Trips', description: 'Explore the local area and its surroundings.' },
-    { icon: <PartyPopper className="h-8 w-8 text-primary"/>, title: 'Fun Activities', description: 'Dancing, cooking classes, and more.' },
-    { icon: <CheckCircle className="h-8 w-8 text-primary"/>, title: 'All-Inclusive', description: 'Accommodation, meals, and activities included.' },
-];
 
 export default function CampsPage() {
   return (
     <div>
-      <section className="bg-primary text-primary-foreground py-20 text-center">
-        <div className="container">
-          <h1 className="font-headline text-5xl font-bold">Seasonal Camps</h1>
-          <p className="mt-4 text-xl max-w-3xl mx-auto">
-            An unforgettable immersion experience. Combine intensive language learning with cultural adventures in our Summer & Winter camps.
-          </p>
-        </div>
-      </section>
-
-      <section className="py-20">
-        <div className="container grid md:grid-cols-2 gap-12 items-center">
-           <div>
-            <Image
-              src="https://placehold.co/600x450.png"
-              alt="Group of students on an excursion"
-              width={600}
-              height={450}
-              className="rounded-lg shadow-lg"
-              data-ai-hint="group travel"
-            />
+      <div
+        className="relative py-20 bg-cover bg-center text-white"
+        style={{ backgroundImage: `url('/images/camps_header_bg.png')` }}
+      >
+        <div className="absolute inset-0 bg-black opacity-40"></div>
+        <h1 className="relative z-10 text-4xl font-bold text-center">Seasonal Camps</h1>
+      </div>
+      <div className="container mx-auto py-20 px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-12 items-center">
+          <div>
+            <h2 className="text-3xl font-bold mb-4">Immersive Language Adventures</h2>
+            <p className="mb-4">
+              Our seasonal camps offer a unique opportunity for children and teens to immerse themselves in a new language and culture. We combine fun, interactive language lessons with exciting cultural activities, excursions, and games.
+            </p>
+            <p>
+              Whether it's a summer of Spanish or a winter of English, our camps provide an unforgettable experience of learning and adventure.
+            </p>
           </div>
           <div>
-            <h2 className="font-headline text-4xl font-bold">Live the Language</h2>
-            <p className="mt-4 text-lg text-muted-foreground">
-              Our seasonal camps are the ultimate way to accelerate your language skills and fall in love with a new culture. Designed for teens and young adults, our program is a perfect balance of structured learning and spontaneous adventure.
-            </p>
-            <Button size="lg" className="mt-8 bg-primary hover:bg-primary/90 text-primary-foreground">Register for Next Camp</Button>
+            <Image
+              src="/images/camps_section_image.png"
+              alt="Seasonal camp"
+              width={600}
+              height={400}
+              className="rounded-lg shadow-lg"
+            />
           </div>
         </div>
-      </section>
-
-       <section className="py-20 bg-secondary">
-        <div className="container">
-          <div className="text-center mb-12">
-            <h2 className="font-headline text-4xl font-bold">Program Highlights</h2>
-          </div>
-          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
-            {highlights.map((highlight) => (
-                <div key={highlight.title} className="text-center">
-                    <div className="flex justify-center mb-4">{highlight.icon}</div>
-                    <h3 className="font-headline text-2xl font-bold">{highlight.title}</h3>
-                    <p className="mt-2 text-muted-foreground">{highlight.description}</p>
-                </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <section className="py-20">
-        <div className="container max-w-4xl mx-auto">
-           <h2 className="font-headline text-4xl font-bold text-center mb-12">Frequently Asked Questions</h2>
-           <Accordion type="single" collapsible className="w-full">
-              <AccordionItem value="item-1">
-                <AccordionTrigger className="font-headline text-lg">What ages are the camps for?</AccordionTrigger>
-                <AccordionContent>
-                  Our camps are primarily designed for teens and young adults aged 16-22. We ensure participants are grouped with peers of a similar age.
-                </AccordionContent>
-              </AccordionItem>
-              <AccordionItem value="item-2">
-                <AccordionTrigger className="font-headline text-lg">What is the duration of the camps?</AccordionTrigger>
-                <AccordionContent>
-                  Camps typically run for 2, 3, or 4 weeks. You can choose the duration that best fits your schedule. Our Summer Camp is in July and Winter Camp is in December/January.
-                </AccordionContent>
-              </AccordionItem>
-              <AccordionItem value="item-3">
-                <AccordionTrigger className="font-headline text-lg">What is the required language level?</AccordionTrigger>
-                <AccordionContent>
-                  All levels are welcome! We conduct a placement test upon arrival to place you in the correct class, from absolute beginner to advanced.
-                </AccordionContent>
-              </AccordionItem>
-               <AccordionItem value="item-4">
-                <AccordionTrigger className="font-headline text-lg">What's included in the price?</AccordionTrigger>
-                <AccordionContent>
-                  The camp fee is all-inclusive, covering your classes, learning materials, accommodation (homestay or shared apartment), most meals, all scheduled activities and excursions, and airport transfer.
-                </AccordionContent>
-              </AccordionItem>
-            </Accordion>
-        </div>
-      </section>
+      </div>
     </div>
   );
 }

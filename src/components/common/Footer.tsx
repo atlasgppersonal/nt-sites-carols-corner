@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { Logo } from "./Logo";
+import Image from "next/image";
 import { Facebook, Instagram, Twitter } from "lucide-react";
 
 const navLinks = [
@@ -10,11 +10,19 @@ const navLinks = [
 
 export function Footer() {
   return (
-    <footer className="bg-secondary text-secondary-foreground">
-      <div className="container py-12">
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-          <div className="flex flex-col items-start">
-            <Logo />
+    <footer style={{ backgroundColor: '#E0F2F7' }} className="text-secondary-foreground">
+      <div className="container mx-auto py-20 px-4 sm:px-6 lg:px-8">
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-8 text-center">
+          <div className="flex flex-col items-center">
+            <div className="relative h-20 w-[400px] bg-transparent">
+              <Image
+                src="/images/linguahub_logo_footer_bg.png"
+                alt="Caro's Conversation Corner Logo"
+                fill
+                className="object-contain"
+                priority
+              />
+            </div>
             <p className="mt-4 text-sm">
               Your friendly corner for language and conversation.
             </p>
@@ -24,7 +32,7 @@ export function Footer() {
               <Link href="#" className="hover:text-primary"><Twitter className="h-6 w-6" /></Link>
             </div>
           </div>
-          <div>
+          <div className="flex flex-col items-center">
             <h3 className="font-headline text-lg font-semibold">Quick Links</h3>
             <ul className="mt-4 space-y-2">
               {navLinks.map((link) => (
@@ -36,7 +44,7 @@ export function Footer() {
               ))}
             </ul>
           </div>
-          <div>
+          <div className="flex flex-col items-center">
             <h3 className="font-headline text-lg font-semibold">Contact Us</h3>
             <address className="mt-4 space-y-2 text-sm not-italic">
               <p>123 Calle, El Poblado</p>
@@ -47,7 +55,7 @@ export function Footer() {
           </div>
         </div>
         <div className="mt-8 border-t border-border pt-6 text-center text-sm">
-          <p>&copy; {new Date().getFullYear()} Caro's Conversation Corner. All rights reserved.</p>
+          <p>&copy; 2025 Caro's Conversation Corner. All rights reserved.</p>
         </div>
       </div>
     </footer>

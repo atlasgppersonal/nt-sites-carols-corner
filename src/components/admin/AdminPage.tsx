@@ -1,50 +1,52 @@
-"use client";
-
 import { Button } from "@/components/ui/button";
-import { Tabs, TabsContent, TabsList, TabsTrigger } from "@/components/ui/tabs";
-import { BlogPostGenerator } from "./BlogPostGenerator";
-import { PlaceholderContentGenerator } from "./PlaceholderContentGenerator";
-import { cookies } from "next/headers";
-import { redirect } from "next/navigation";
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from "@/components/ui/card";
 import Link from "next/link";
 
+export function AdminPage() {
+  return (
+    <div className="container mx-auto px-4 py-8">
+      <h1 className="text-4xl font-bold text-center mb-12">Admin Dashboard</h1>
 
-async function handleLogout() {
-    'use server';
-    cookies().delete('linguahub-admin-auth');
-    redirect('/admin/login');
-}
+      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+        {/* Blog Post Generator Card */}
+        <Card>
+          <CardHeader>
+            <CardTitle>Generate Blog Posts</CardTitle>
+            <CardDescription>Create engaging blog content using AI.</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Link href="/admin/blog-post-generator" passHref>
+              <Button className="w-full">Go to Generator</Button>
+            </Link>
+          </CardContent>
+        </Card>
 
-export default function AdminPage() {
-    return (
-        <div className="min-h-screen bg-muted/40">
-            <header className="bg-background border-b">
-                <div className="container flex h-16 items-center justify-between">
-                    <h1 className="font-headline text-2xl">Admin Dashboard</h1>
-                     <div className="flex items-center gap-4">
-                        <Button variant="outline" asChild>
-                            <Link href="https://calendly.com/app/dashboard" target="_blank">Manage Bookings</Link>
-                        </Button>
-                        <form action={handleLogout}>
-                            <Button type="submit" variant="destructive">Logout</Button>
-                        </form>
-                     </div>
-                </div>
-            </header>
-            <main className="container py-8">
-                <Tabs defaultValue="blog-generator">
-                    <TabsList className="grid w-full grid-cols-2 max-w-lg">
-                        <TabsTrigger value="blog-generator">Blog Post Generator</TabsTrigger>
-                        <TabsTrigger value="placeholder-generator">Placeholder Content</TabsTrigger>
-                    </TabsList>
-                    <TabsContent value="blog-generator">
-                       <BlogPostGenerator />
-                    </TabsContent>
-                    <TabsContent value="placeholder-generator">
-                        <PlaceholderContentGenerator />
-                    </TabsContent>
-                </Tabs>
-            </main>
-        </div>
-    )
+        {/* Placeholder Content Generator Card */}
+        <Card>
+          <CardHeader>
+            <CardTitle>Generate Placeholder Content</CardTitle>
+            <CardDescription>Quickly create text and image placeholders for development.</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Link href="/admin/placeholder-content-generator" passHref>
+              <Button className="w-full">Go to Generator</Button>
+            </Link>
+          </CardContent>
+        </Card>
+
+        {/* Manage Bookings Card */}
+        <Card>
+          <CardHeader>
+            <CardTitle>Manage Bookings</CardTitle>
+            <CardDescription>View and manage all scheduled bookings.</CardDescription>
+          </CardHeader>
+          <CardContent>
+            <Button asChild className="w-full">
+                            <Link href="https://calendly.com/caroscornermedellin" target="_blank">Manage Bookings</Link>
+            </Button>
+          </CardContent>
+        </Card>
+      </div>
+    </div>
+  );
 }

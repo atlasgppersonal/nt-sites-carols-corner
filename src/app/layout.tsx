@@ -25,7 +25,9 @@ export default function RootLayout({
       </head>
       <body className={cn('font-body antialiased min-h-screen flex flex-col')}>
         <Header />
-        <main className="flex-grow">{children}</main>
+        <main className="flex-grow" style={{ maxWidth: '1280px', marginLeft: 'auto', marginRight: 'auto', paddingLeft: '1rem', paddingRight: '1rem' }}>
+          {children}
+        </main>
         <Footer />
         <FloatingBookingButton />
         <Toaster />

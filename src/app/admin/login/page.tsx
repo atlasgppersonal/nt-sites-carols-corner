@@ -13,7 +13,7 @@ async function handleLogin(formData: FormData) {
 
   // In a real app, use a more secure comparison
   if (password === process.env.ADMIN_SECRET_KEY) {
-    cookies().set('linguahub-admin-auth', process.env.ADMIN_SECRET_KEY, {
+    (await cookies()).set('linguahub-admin-auth', process.env.ADMIN_SECRET_KEY, {
       httpOnly: true,
       secure: process.env.NODE_ENV === 'production',
       maxAge: 60 * 60 * 24 * 7, // 1 week
@@ -25,7 +25,7 @@ async function handleLogin(formData: FormData) {
   }
 }
 
-export default function AdminLoginPage({ searchParams }: { searchParams: { error?: string } }) {
+export default async function AdminLoginPage({ searchParams }: { searchParams: { error?: string } }) {
   return (
     <div className="flex min-h-screen items-center justify-center bg-secondary">
       <Card className="w-full max-w-sm">
